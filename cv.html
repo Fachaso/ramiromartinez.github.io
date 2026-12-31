@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Ramiro T. Martinez</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    @page {
+      size: A4 portrait;
+      margin: 8mm 10mm;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body {
+        background: white !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .cv-sheet {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      section, header {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      a { text-decoration: none !important; color: inherit !important; }
+    }
+  </style>
+</head>
+<body class="bg-[#0b1120] text-slate-800 min-h-screen py-6 px-3 sm:px-6 antialiased">
+
+  <!-- BARRA SUPERIOR (oculta al imprimir/guardar PDF) -->
+  <div class="no-print max-w-[820px] mx-auto mb-6 flex flex-wrap items-center justify-between gap-3 bg-slate-900 border border-slate-800 p-3 rounded-xl shadow-lg">
+    <a href="index.html" class="inline-flex items-center gap-2 text-sm text-slate-300 hover:text-cyan-400 transition-colors">
+      <i class="fa-solid fa-arrow-left"></i> Volver al Portfolio
+    </a>
+
+    <div class="flex items-center gap-2 sm:gap-3">
+      <a href="cv-en.html" class="px-3 py-1.5 text-xs font-mono font-semibold rounded bg-slate-800 border border-slate-700 text-slate-300 hover:text-cyan-400 transition-all flex items-center gap-1.5">
+        <i class="fa-solid fa-globe"></i> English Version
+      </a>
+
+      <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold rounded bg-cyan-500 text-slate-950 hover:bg-cyan-400 transition-all shadow-md shadow-cyan-500/20" title="Guardar como PDF con texto seleccionable para sistemas ATS">
+        <i class="fa-solid fa-file-arrow-down"></i> Guardar como PDF
+      </button>
+    </div>
+  </div>
+
+  <!-- HOJA DEL CV (calibrada para 1 hoja A4) -->
+  <div id="cv-hoja" class="cv-sheet max-w-[820px] w-full mx-auto bg-white rounded-lg p-7 sm:p-9 shadow-2xl text-slate-800 box-border">
+
+    <!-- ENCABEZADO -->
+    <header class="border-b border-slate-200 pb-3 mb-3">
+      <h1 class="text-3xl font-extrabold text-slate-900 tracking-tight leading-none">Ramiro T. Martinez</h1>
+      <p class="text-[13px] font-mono font-semibold text-sky-600 mt-1">Estudiante de Ingeniería en Informática (UBA) | Técnico en Electrónica | Desarrollo Fullstack &amp; Soporte IT</p>
+
+      <div class="flex flex-wrap gap-y-1 gap-x-4 text-[11.5px] text-slate-600 mt-2 font-medium">
+        <span><i class="fa-solid fa-location-dot text-sky-600"></i> Villa Devoto, CABA, Argentina</span>
+        <span><i class="fa-solid fa-phone text-sky-600"></i> +54 11 3404-2203</span>
+        <a href="mailto:ramarti2003@gmail.com" class="hover:text-sky-600"><i class="fa-solid fa-envelope text-sky-600"></i> ramarti2003@gmail.com</a>
+        <a href="https://github.com/Fachaso" target="_blank" rel="noopener noreferrer" class="hover:text-sky-600"><i class="fa-brands fa-github text-sky-600"></i> github.com/Fachaso</a>
+        <a href="https://www.linkedin.com/in/ramiro-martinez-671302228" target="_blank" rel="noopener noreferrer" class="hover:text-sky-600"><i class="fa-brands fa-linkedin text-sky-600"></i> linkedin.com/in/ramiro-martinez-671302228</a>
+      </div>
+    </header>
+
+    <!-- PERFIL PROFESIONAL -->
+    <section class="mb-3">
+      <h2 class="text-[11px] font-mono uppercase tracking-widest text-sky-600 font-bold mb-1">Perfil Profesional</h2>
+      <p class="text-[12px] leading-relaxed text-slate-700">
+        Estudiante de Ingeniería en Informática en la Universidad de Buenos Aires (UBA) y Técnico en Electrónica, con experiencia en desarrollo web fullstack (Python, Flask, Jinja2, APIs REST, MySQL, HTML/CSS/JS) y diagnóstico de hardware y sistemas electrónicos. Busco incorporarme en posiciones Trainee / Junior en el área de Sistemas (Desarrollo de Software, Soporte Técnico IT, QA) o Electrónica Técnica, con disponibilidad horaria inmediata y compromiso para aportar soluciones eficientes mientras continúo mis estudios.
+      </p>
+    </section>
+
+    <!-- PROYECTOS DE SOFTWARE -->
+    <section class="mb-3">
+      <h2 class="text-[11px] font-mono uppercase tracking-widest text-sky-600 font-bold mb-1.5">Proyectos de Software</h2>
+      <div class="space-y-2">
+        <div>
+          <div class="flex flex-wrap justify-between items-baseline gap-1">
+            <h3 class="text-[12.5px] font-bold text-slate-900">Cine Paradiso — Sistema Web Fullstack de Venta de Entradas</h3>
+            <span class="font-mono text-[11px] text-sky-700 font-semibold">Proyecto Integrador FIUBA (2026)</span>
+          </div>
+          <p class="text-[11px] font-mono text-slate-500 mt-0.5">
+            Backend: github.com/Fachaso/Backend-Cine-Paradiso • Frontend: github.com/lutzio07/Front-Cine-Paradiso
+          </p>
+          <ul class="list-disc list-inside text-[11.5px] text-slate-700 mt-1 space-y-0.5">
+            <li>Desarrollo colaborativo (metodología ágil, backlog, branches y Pull Requests) de API REST en Python/Flask + MySQL y Frontend Web BFF en Flask + Jinja2 (HTML5, CSS3 y JavaScript).</li>
+            <li>Portal público para clientes (cartelera con filtros y compra de entradas) y panel ADMIN para gestión de películas, salas, funciones, estadísticas y validación de códigos QR.</li>
+            <li>Endpoints seguros de autenticación y recuperación de contraseña, generación y envío de tickets QR por email, reglas de negocio y documentación de API con Swagger.</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="flex flex-wrap justify-between items-baseline gap-1">
+            <h3 class="text-[12.5px] font-bold text-slate-900">Juego BuscaMinas en Python</h3>
+            <span class="font-mono text-[11px] text-sky-700 font-semibold">github.com/Fachaso/BuscaMinas • Proyecto Personal</span>
+          </div>
+          <p class="text-[11.5px] text-slate-700 mt-0.5">
+            Implementación completa del juego clásico aplicando lógica matricial, validación de estados, algoritmos de despeje de celdas y control de versiones con Git.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCACIÓN -->
+    <section class="mb-3">
+      <h2 class="text-[11px] font-mono uppercase tracking-widest text-sky-600 font-bold mb-1.5">Educación</h2>
+      <div class="space-y-1.5">
+        <div>
+          <div class="flex justify-between items-baseline">
+            <h3 class="text-[12.5px] font-bold text-slate-900">Ingeniería en Informática — FIUBA (UBA)</h3>
+            <span class="text-[11px] font-mono text-slate-500 font-semibold">2026 — Presente</span>
+          </div>
+          <p class="text-[11.5px] text-slate-600">Materias aprobadas / en cierre: Fundamentos de Programación (equivalencia FCEN-UBA) e Introducción al Desarrollo de Software (2° cuat. 2026). Próxima materia: Algoritmos y Estructuras de Datos.</p>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-baseline">
+            <h3 class="text-[12.5px] font-bold text-slate-900">Licenciatura en Ciencias de la Computación — FCEN (UBA)</h3>
+            <span class="text-[11px] font-mono text-slate-500 font-semibold">2025 — 2026</span>
+          </div>
+          <p class="text-[11.5px] text-slate-600">Cursada inicial con aprobación de Introducción a la Programación (acreditada por equivalencia en FIUBA).</p>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-baseline">
+            <h3 class="text-[12.5px] font-bold text-slate-900">Técnico en Electrónica — Escuela Cristiana Evangélica Argentina (ECEA)</h3>
+            <span class="text-[11px] font-mono text-slate-500 font-semibold">Egresado 2022</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-baseline">
+            <h3 class="text-[12.5px] font-bold text-slate-900">Certificación en Programación Web FullStack — UTN (E-Learning Total)</h3>
+            <span class="text-[11px] font-mono text-slate-500 font-semibold">2021</span>
+          </div>
+          <p class="text-[11.5px] text-slate-600">Desarrollo web frontend y backend con HTML5, CSS3, JavaScript, Bootstrap, PHP y bases de datos MySQL.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA LABORAL -->
+    <section class="mb-3">
+      <h2 class="text-[11px] font-mono uppercase tracking-widest text-sky-600 font-bold mb-1.5">Experiencia Laboral</h2>
+      <div>
+        <div class="flex justify-between items-baseline">
+          <h3 class="text-[12.5px] font-bold text-slate-900">Pasante Técnico en Electrónica — <span class="text-sky-700 font-semibold">Rayos X Dinan S.A.</span></h3>
+          <span class="text-[11px] font-mono text-slate-500 font-semibold">2022</span>
+        </div>
+        <ul class="list-disc list-inside text-[11.5px] text-slate-700 mt-1 space-y-0.5">
+          <li>Asistencia técnica en el ensamble, mantenimiento preventivo/correctivo y puesta a punto de equipos de radiografía.</li>
+          <li>Diagnóstico de fallas en circuitos electrónicos, soldadura de componentes y pruebas funcionales de hardware.</li>
+          <li>Cumplimiento estricto de normativas de seguridad eléctrica y protocolos técnicos de calidad.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HABILIDADES TÉCNICAS -->
+    <section class="border-t border-slate-200 pt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[11.5px]">
+      <div class="space-y-1">
+        <h3 class="font-mono text-sky-600 uppercase tracking-wider font-bold text-[11px]">Software &amp; Sistemas</h3>
+        <p><strong class="text-slate-900">Lenguajes:</strong> Python, JavaScript, C, C++, PHP, Assembler.</p>
+        <p><strong class="text-slate-900">Web &amp; DB:</strong> Flask, Jinja2, APIs REST (BFF), Swagger, HTML5, CSS3, Bootstrap, SQL (MySQL), modelado relacional.</p>
+        <p><strong class="text-slate-900">Herramientas:</strong> Git, GitHub (branches/PRs), Windows, Linux, diagnóstico de hardware.</p>
+      </div>
+      <div class="space-y-1">
+        <h3 class="font-mono text-sky-600 uppercase tracking-wider font-bold text-[11px]">Electrónica &amp; Idiomas</h3>
+        <p><strong class="text-slate-900">Electrónica:</strong> Microcontroladores (Arduino, PIC), soldadura, análisis de circuitos, Proteus, AutoCAD, SketchUp.</p>
+        <p><strong class="text-slate-900">Idiomas:</strong> Español (Nativo), Inglés Intermedio (Academia Cultural Inglesa Devoto).</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
